@@ -27,10 +27,10 @@ Conectividade
 Equipe reduzida: O projeto será desenvolvido por apenas UMA pessoa.
 
 ### Marcos
-Concluir planejamento -- 17/10/2025
-Desenvolvimento       -- 20/10/2025
-Validação do MVP      -- 29/10/2025
-Lançamento do Web-Site -- 30/10/2025
+* **Concluir planejamento** -- 17/10/2025
+* **Desenvolvimento**       -- 20/10/2025
+* **Validação do MVP**      -- 29/10/2025
+* **Lançamento do Web-Site** -- 30/10/2025
 
 ### Riscos
 Prazo (Atraso na entrega devido ao tamanho da equipe - Alto)           

@@ -19,16 +19,19 @@ R$ 360,00
 ### Tempo Máximo para conclusão do projeto
 25 horas, considerando ajustes e validações
 
-## Restrições
+### Premissas
+Divulgação
+Conectividade
+
+### Restrições
 Equipe reduzida: O projeto será desenvolvido por apenas UMA pessoa.
 
-## Marcos
+### Marcos
 Concluir planejamento -- 17/10/2025
 Desenvolvimento       -- 20/10/2025
 Validação do MVP      -- 29/10/2025
 Lançamento do Web-Site -- 30/10/2025
 
-## Riscos
-#### Prazo (Atraso na entrega devido ao tamanho da equipe - Alto)           
-#### Técnico (Bugs no desenvolvimento do JavaScript - Alto)
-
+### Riscos
+Prazo (Atraso na entrega devido ao tamanho da equipe - Alto)           
+Técnico (Bugs no desenvolvimento do JavaScript - Alto)
